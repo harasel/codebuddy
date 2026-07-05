@@ -173,7 +173,7 @@ a {
 .hero {
   position: relative;
   overflow: hidden;
-  padding: 40px 32px 120px;
+  padding: 87px 32px;
   background: radial-gradient(
       1200px 700px at 78% 15%,
       rgba(34, 192, 122, 0.12),
